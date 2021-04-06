@@ -12,5 +12,5 @@
 |Filter Function|In the list view users have the controls to filter assignments (by subject, grade levels, etc.)|
 |Sort Function|In the list view users have the controls to sort assignments (by alphabetical order)|
 |About Page|Add a web page that is about the web application, its purpose, and its creators|
-|Publish Features|Logged in users can publish or unpublish their assignments|
+|Publish Feature|Logged in users can publish or unpublish their assignments|
 |Assignment Translation|Web app can translate uploaded files into different languages (English, French, Mandarin, Spanish, Arabic)|
