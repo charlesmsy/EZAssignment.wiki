@@ -5,4 +5,6 @@ Menu buttons located at the top of the content on the right side. Right below th
 
 This was the site that my client (Mr. Mery) showed me in our initial meeting. This website does have a simple UI to get straight to the point with having all the search and filter functions on the front page. While the teaching resources in the e-commerce site do contain what is needed to aid teachers, it is all behind a paywall. The client would like this new web app to be able to allow teachers to access teaching resources for free. 
 
+Googling around, I found this Reddit post that helped. https://www.reddit.com/r/teaching/comments/8aieki/are_there_any_good_resource_sites_other_than/
+
 https://betterlesson.com/home?from=bl_landing_plans_cta
