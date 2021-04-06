@@ -1,3 +1,4 @@
+# Teachers Pay Teachers
 https://www.teacherspayteachers.com/
 
 Teachers Pay Teachers is an e-commerce website where teachers can find teaching resources for their classes purchase said resources. In addition, teachers can log in to the site and sell their resources to other teachers. The UI for the site is quite simple. The primary background color is off-white. The secondary color is green. Text colors are standard black. The site covers screen sizes from desktop screens and is responsive to mobile screens size.
