@@ -1,3 +1,4 @@
+** Priority function in descending order!
 | Issue Name | Description |
 |------------|-------------|
 |List view of assignments|Web app can display list view of items|
