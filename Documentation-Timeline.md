@@ -5,7 +5,7 @@
 |Similar-like apps research|Analysis of comparable apps. Update wiki with research results.|4|April 6||
 |Create Backlog and MVP|Based on the minimal viable product, generate a backlog feature to be developed. Update wiki with MVP and backlog.|2|April 6||
 |Digital Prototype|Generate a digital prototype for usability testing.|8|April 13||
-|Usability Testing (digital prototype)|Usability test results on the digital prototype of the app; ID and recommend changes to the app. Update wiki with results of usability testing.|8|April 13||
+|Usability Testing (digital prototype)|Usability test results on the digital prototype of the app; ID and recommend changes to the app. Update wiki with results of usability testing.|8|April 20||
 |Generate backend of the app|Based on what is needed for the backend, create a backend that the front-end app can use. Document development in Github’s kanban board and wiki.|40|April 27||
 |Generate frontend and connect to the backend|Using the results of the digital usability testing, Generate the front end and link it to the back end. Document development in Github’s kanban board and wiki.|40|May 11||
 |Get the App Online|Upload the web app, get it a domain name, and make it accessible by users.|8|May 18||
